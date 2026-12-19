@@ -1,0 +1,10 @@
+Pine Hardware Traders
+Invoice No: PHT/2026/091
+Invoice Date: 2026-10-19
+Due Date: 2026-11-03
+GSTIN: 19ABCDE1234F1Z5
+Currency: INR
+Item: Steel fasteners | Quantity: 50 | Unit Price: 20 | Amount: 1200
+Subtotal: 1200
+GST: 216
+Total: 1416

@@ -1,0 +1,10 @@
+NORTHSTAR OFFICE SOLUTIONS PRIVATE LIMITED
+Invoice No: NS-2026-1042
+Invoice Date: 25-Aug-2026
+Due Date: 25-Sep-2026
+Bill To: Meridian Learning Services Pvt. Ltd.
+Currency: INR
+Item: Ergonomic Office Chair | Quantity: 10 | Unit Price: 10000 | Amount: 100000
+Subtotal: INR 100000
+GST: INR 18000
+Total: INR 118000

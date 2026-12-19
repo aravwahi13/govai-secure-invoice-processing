@@ -1,0 +1,10 @@
+Orchid Office Supplies Private Limited
+Invoice No: OOS/2026/001
+Invoice Date: 2026-10-10
+Due Date: 2026-10-25
+GSTIN: 27ABCDE1234F1Z5
+Currency: INR
+Item: A4 copier paper | Quantity: 10 | Unit Price: 250 | Amount: 2500
+Subtotal: 2500
+GST: 450
+Total: 2950

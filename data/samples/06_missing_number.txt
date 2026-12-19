@@ -1,0 +1,9 @@
+Maple Logistics Private Limited
+Invoice Date: 2026-10-17
+Due Date: 2026-11-01
+GSTIN: 06ABCDE1234F1Z5
+Currency: INR
+Item: Local delivery | Quantity: 2 | Unit Price: 750 | Amount: 1500
+Subtotal: 1500
+GST: 270
+Total: 1770

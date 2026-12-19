@@ -1,0 +1,10 @@
+ORBITAL CLOUD SYSTEMS PRIVATE LIMITED
+Invoice No: OCS-2026-2088
+Invoice Date: 02-Sep-2026
+Due Date: 17-Sep-2026
+Bill To: Meridian Learning Services Pvt. Ltd.
+Currency: INR
+Item: Annual Cloud Hosting Plan | Quantity: 1 | Unit Price: 850000 | Amount: 850000
+Subtotal: INR 850000
+GST: INR 153000
+Total: INR 1003000

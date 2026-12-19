@@ -1,0 +1,9 @@
+GREENLEAF STATIONERY WORKS
+Invoice No: GL-2026-3091
+Invoice Date: 10-Sep-2026
+Due Date: 10-Oct-2026
+Currency: INR
+Item: Printer Paper Ream | Quantity: 40 | Unit Price: 260 | Amount: 10400
+Subtotal: INR 10400
+GST: INR 1872
+Total: INR 12272

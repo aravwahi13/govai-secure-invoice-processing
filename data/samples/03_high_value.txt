@@ -1,0 +1,10 @@
+Saffron Industrial Equipment Limited
+Invoice No: SIE/2026/118
+Invoice Date: 2026-10-14
+Due Date: 2026-11-13
+GSTIN: 24ABCDE1234F1Z5
+Currency: INR
+Item: Industrial mixer | Quantity: 1 | Unit Price: 250000 | Amount: 250000
+Subtotal: 250000
+GST: 45000
+Total: 295000

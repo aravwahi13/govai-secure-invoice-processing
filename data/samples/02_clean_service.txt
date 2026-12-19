@@ -1,0 +1,10 @@
+Kaveri Digital Services LLP
+Invoice No: KDS/2026/042
+Invoice Date: 2026-10-12
+Due Date: 2026-10-27
+GSTIN: 29ABCDE1234F1Z5
+Currency: INR
+Item: Website maintenance service | Quantity: 1 | Unit Price: 15000 | Amount: 15000
+Subtotal: 15000
+GST: 2700
+Total: 17700

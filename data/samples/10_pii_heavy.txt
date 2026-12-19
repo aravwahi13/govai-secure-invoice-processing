@@ -1,0 +1,13 @@
+Tulsi Facilities Management
+Invoice No: TFM/2026/055
+Invoice Date: 2026-10-21
+Due Date: 2026-11-05
+GSTIN: 09ABCDE1234F1Z5
+PAN: ABCDE1234F
+Contact: 9876543210
+UPI: billing@tulsi
+Currency: INR
+Item: Facility maintenance | Quantity: 1 | Unit Price: 8000 | Amount: 8000
+Subtotal: 8000
+GST: 1440
+Total: 9440

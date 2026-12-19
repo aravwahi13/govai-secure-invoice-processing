@@ -1,0 +1,3 @@
+thresholds:
+  human_review: 15
+  reject: 70

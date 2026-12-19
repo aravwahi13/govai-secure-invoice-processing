@@ -1,0 +1,10 @@
+Indigo Business Solutions
+Invoice No: IBS/2026/071
+Invoice Date: 2026-10-16
+Due Date: 2026-10-31
+GSTIN: INVALID-GSTIN
+Currency: INR
+Item: Consulting hours | Quantity: 8 | Unit Price: 2000 | Amount: 16000
+Subtotal: 16000
+GST: 2880
+Total: 18880

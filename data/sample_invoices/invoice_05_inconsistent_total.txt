@@ -1,0 +1,9 @@
+RIVERSTONE IT SERVICES PRIVATE LIMITED
+Invoice No: RS-2026-5125
+Invoice Date: 15-Sep-2026
+Due Date: 15-Oct-2026
+Currency: INR
+Item: Network Maintenance Service | Quantity: 1 | Unit Price: 100000 | Amount: 100000
+Subtotal: INR 100000
+GST: INR 18000
+Total: INR 125000

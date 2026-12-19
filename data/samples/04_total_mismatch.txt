@@ -1,0 +1,10 @@
+Nimbus Stationery LLP
+Invoice No: NS/2026/019
+Invoice Date: 2026-10-15
+Due Date: 2026-10-30
+GSTIN: 07ABCDE1234F1Z5
+Currency: INR
+Item: Printer cartridges | Quantity: 4 | Unit Price: 1000 | Amount: 4000
+Subtotal: 4000
+GST: 720
+Total: 4000

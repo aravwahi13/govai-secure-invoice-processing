@@ -1,0 +1,10 @@
+Harbor Packaging Works
+Invoice No: HPW/2026/008
+Invoice Date: 2026-10-18
+Due Date: 2026-10-01
+GSTIN: 33ABCDE1234F1Z5
+Currency: INR
+Item: Corrugated boxes | Quantity: 100 | Unit Price: 12 | Amount: 1200
+Subtotal: 1200
+GST: 216
+Total: 1416

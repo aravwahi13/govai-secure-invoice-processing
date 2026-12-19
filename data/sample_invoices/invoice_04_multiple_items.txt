@@ -1,0 +1,11 @@
+PINE LABS EQUIPMENT PRIVATE LIMITED
+Invoice No: PL-2026-4110
+Invoice Date: 12-Sep-2026
+Due Date: 12-Oct-2026
+Currency: INR
+Item: USB Keyboard | Quantity: 20 | Unit Price: 850 | Amount: 17000
+Item: Wireless Mouse | Quantity: 20 | Unit Price: 650 | Amount: 13000
+Item: 24 Inch Monitor | Quantity: 5 | Unit Price: 12500 | Amount: 62500
+Subtotal: INR 92500
+GST: INR 16650
+Total: INR 109150

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<style>text{font-family:Arial,sans-serif;fill:#102a43;font-size:18px}.box{fill:#eaf2f8;stroke:#1f4e79;stroke-width:2}.future{fill:#f6f0df;stroke:#8a6d1d;stroke-width:2}.arrow{stroke:#52616b;stroke-width:2;marker-end:url(#a)}</style><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52616b"/></marker></defs>
+<rect x="510" y="25" width="180" height="50" rx="8" class="box"/><text x="600" y="57" text-anchor="middle">Finance User</text>
+<path d="M600 75v45" class="arrow"/><rect x="455" y="125" width="290" height="55" rx="8" class="box"/><text x="600" y="158" text-anchor="middle">Application Layer</text>
+<path d="M600 180v45" class="arrow"/><rect x="455" y="230" width="290" height="55" rx="8" class="box"/><text x="600" y="263" text-anchor="middle">Document Processing</text>
+<path d="M600 285v40" class="arrow"/><rect x="455" y="330" width="290" height="55" rx="8" class="future"/><text x="600" y="363" text-anchor="middle">AI Orchestrator Planned</text>
+<path d="M520 385L245 435" class="arrow"/><path d="M600 385v50" class="arrow"/><path d="M680 385l275 50" class="arrow"/>
+<rect x="120" y="440" width="250" height="55" rx="8" class="future"/><text x="245" y="473" text-anchor="middle">Extraction Agent</text><rect x="475" y="440" width="250" height="55" rx="8" class="future"/><text x="600" y="473" text-anchor="middle">Validation Agent</text><rect x="830" y="440" width="250" height="55" rx="8" class="future"/><text x="955" y="473" text-anchor="middle">Risk Agent</text>
+<text x="600" y="545" text-anchor="middle" font-size="16">Later milestones add policy governance, supervisor, decision recommendation, and audit store.</text>
+</svg>
